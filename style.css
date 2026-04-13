@@ -87,7 +87,7 @@ h1 {
     gap: 12px;
 }
 
-input[type="text"] {
+textarea {
     flex: 1;
     padding: 14px 20px;
     background-color: var(--input-bg);
@@ -98,13 +98,15 @@ input[type="text"] {
     font-family: inherit;
     transition: var(--transition);
     outline: none;
+    resize: vertical;
+    min-height: 100px;
 }
 
-input[type="text"]::placeholder {
+textarea::placeholder {
     color: var(--text-muted);
 }
 
-input[type="text"]:focus {
+textarea:focus {
     border-color: var(--primary-color);
     box-shadow: 0 0 0 4px rgba(129, 140, 248, 0.2);
     background-color: var(--item-bg);
@@ -181,6 +183,8 @@ input[type="text"]:focus {
     word-break: break-all;
     flex: 1;
     margin-right: 20px;
+    white-space: pre-wrap;
+    line-height: 1.5;
 }
 
 .actions {
